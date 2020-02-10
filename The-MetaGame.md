@@ -50,6 +50,14 @@ Achievement are an easy way of displaying what the one has done with a stamp of 
 # Founders & Funders
 These are the original leaderboards of MetaGame. One is meant to measure how much work one has contributed to MetaGame, and the other, how much funds one has pledged.
 
+# Joining MetaGame
+Players join the MetaGame by contributing work or funds. 
+Post-1.0, Guilds join the game by offering some of their resources to the MetaGame DAO. 
+Eg. if you're a podcasting Guild, the resource you produce is attention. 
+- You pledge some of it into the MetaGame DAO for votes in the DAO.
+- You are free to allocate/sell the rest of it inside the MetaGame economy yourself.
+Same goes for investment funds who need to partner with the MetaGame to be able to invest inside the projects of MetaGame.
+
 
 # FAQ
 What is MetaFam
