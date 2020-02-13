@@ -52,6 +52,9 @@ These are the original leaderboards of MetaGame. One is meant to measure how muc
 
 # Joining MetaGame
 Players join the MetaGame by contributing work or funds. 
+There are many ways to earn your stay as a work contributor. 
+Join [MetaGame Discord](https://discordapp.com/invite/Hf54gd8) and see the pinned post in #signpost for the simplest way or simply go see the Issues tab here on github then report on Discord after doing some work to get your membership and Seeds.
+
 Post-1.0, Guilds join the game by offering some of their resources to the MetaGame DAO. 
 Eg. if you're a podcasting Guild, the resource you produce is attention. 
 - You pledge some of it into the MetaGame DAO for votes in the DAO.
