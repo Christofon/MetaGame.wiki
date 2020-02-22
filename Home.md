@@ -82,3 +82,14 @@ Why?
 
 Memes for quick understanding:
 - Layer 2 for real life
+
+# Navigation
+
+* [Blog](https://metagame.substack.com/)
+* [Github](https://github.com/MetaFam/MetaGame)
+* [Aragon](https://mainnet.aragon.org/#/metagame/home/)
+* [Website](https://metagame.wtf/)
+* [Discourse](https://metagame.trydiscourse.com/)
+* [SourceCred](https://metafam.github.io/TheSource/timeline/@metagame/)
+* [Wiki](https://github.com/MetaFam/MetaGame/wiki)
+* [Interspace]([interspace.metagame.wtf)
