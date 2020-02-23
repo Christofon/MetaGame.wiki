@@ -91,5 +91,4 @@ Memes for quick understanding:
 * [Website](https://metagame.wtf/)
 * [Discourse](https://metagame.trydiscourse.com/)
 * [SourceCred](https://metafam.github.io/TheSource/timeline/@metagame/)
-* [Wiki](https://github.com/MetaFam/MetaGame/wiki)
 * [Interspace]([interspace.metagame.wtf)
